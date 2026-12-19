@@ -1,0 +1,447 @@
+//BOX MODEL
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Practice</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #eeeeee;
+            margin: 25px;
+            color: #292929;
+        }
+
+        h1 {
+            text-align: center;
+            color: #31566b;
+            font-size: 28px;
+        }
+
+        .part {
+            background: white;
+            padding: 18px;
+            margin: 25px 0;
+            border: 1px solid #cccccc;
+        }
+
+        h3 {
+            border-left: 4px solid #367d91;
+            padding-left: 10px;
+        }
+
+        .outline-box {
+            display: inline-block;
+            width: 100px;
+            padding: 18px 5px;
+            margin: 7px;
+            text-align: center;
+            background: #e1edf0;
+            font-weight: bold;
+        }
+
+        .dotted { outline: 3px dotted #367d91; }
+        .dashed { outline: 3px dashed #367d91; }
+        .solid { outline: 3px solid #367d91; }
+        .double { outline: 4px double #367d91; }
+        .groove { border: 4px groove #367d91; }
+        .ridge { border: 4px ridge #367d91; }
+        .inset { border: 4px inset #367d91; }
+        .outset { border: 4px outset #367d91; }
+
+        .box {
+            background: #e9c7a5;
+            width: 340px;
+            padding: 22px;
+            margin-top: 20px;
+        }
+
+        .border-box {
+            background: #b8c9a0;
+            border: 5px solid #555;
+            padding: 20px;
+        }
+
+        .content {
+            height: 80px;
+            background: #9bc5ca;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 22px;
+            flex-wrap: wrap;
+            margin-top: 25px;
+        }
+
+        .card {
+            background: #fafafa;
+            width: 210px;
+            min-height: 250px;
+            padding: 12px;
+            text-align: center;
+            border: 2px solid #367d91;
+            margin-bottom: 10px;
+        }
+
+        .card:nth-child(2) {
+            border: 2px dashed #b58a44;
+        }
+
+        .card:nth-child(3) {
+            border: 2px dotted #8b6b9b;
+        }
+
+        .circle {
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            background: #31566b;
+            color: white;
+            margin: 20px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 19px;
+        }
+
+        .job {
+            color: #777;
+            font-size: 14px;
+        }
+
+        button {
+            background: white;
+            padding: 9px 27px;
+            border: 2px solid #31566b;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Box Model Practice</h1>
+
+    <div class="part">
+        <h3>Part 1 — Outline Styles</h3>
+
+        <div class="outline-box dotted">dotted</div>
+        <div class="outline-box dashed">dashed</div>
+        <div class="outline-box solid">solid</div>
+        <div class="outline-box double">double</div>
+        <br>
+        <div class="outline-box groove">groove</div>
+        <div class="outline-box ridge">ridge</div>
+        <div class="outline-box inset">inset</div>
+        <div class="outline-box outset">outset</div>
+    </div>
+
+    <div class="part">
+        <h3>Part 2 — Box Model</h3>
+
+        <div class="box">
+            <div class="border-box">
+                <div class="content">
+                    Content 300 × 80
+                </div>
+            </div>
+        </div>
+
+        <p>Total width = 394px</p>
+    </div>
+
+    <div class="part">
+        <h3>Part 3 — Team Cards</h3>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="circle">AL</div>
+                <h3>Aysel Aliyeva</h3>
+                <p class="job">Frontend Developer</p>
+                <button>Follow</button>
+            </div>
+
+            <div class="card">
+                <div class="circle">RM</div>
+                <h3>Rashad Mammadov</h3>
+                <p class="job">UI / UX Designer</p>
+                <button>Follow</button>
+            </div>
+
+            <div class="card">
+                <div class="circle">NH</div>
+                <h3>Nigar Hasanova</h3>
+                <p class="job">Backend Developer</p>
+                <button>Follow</button>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
+
+
+//BAKU COFFE HOUSE
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Baku Coffee House</title>
+
+    <style>
+        body {
+            margin: 0;
+            background-color: #f5eee5;
+            font-family: Arial, sans-serif;
+            color: #4b2d24;
+        }
+
+        header {
+            background-color: #50342d;
+            color: white;
+            text-align: center;
+            padding: 45px;
+        }
+
+        header h1 {
+            font-family: cursive;
+            font-size: 56px;
+            margin: 0;
+        }
+
+        header p {
+            font-family: Georgia, serif;
+            font-style: italic;
+            margin-bottom: 5px;
+        }
+
+        .section {
+            background-color: white;
+            margin: 30px 40px;
+            padding: 20px 25px;
+            border: 1px solid #d9c9bd;
+        }
+
+        h2 {
+            font-family: Georgia, serif;
+            border-left: 5px solid orange;
+            padding-left: 10px;
+            font-size: 25px;
+        }
+
+        .fonts {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .font-box {
+            background-color: #fff8e6;
+            border: 1px solid #f5d7a5;
+            padding: 15px;
+            width: 185px;
+        }
+
+        .font-box small {
+            color: #8b6a57;
+        }
+
+        .font-box p {
+            font-size: 20px;
+            margin-bottom: 5px;
+        }
+
+        .times {
+            font-family: "Times New Roman", serif;
+        }
+
+        .arial {
+            font-family: Arial, sans-serif;
+        }
+
+        .courier {
+            font-family: "Courier New", monospace;
+        }
+
+        .style-text p {
+            font-family: Georgia, serif;
+            font-size: 19px;
+        }
+
+        .menu {
+            width: 500px;
+            max-width: 100%;
+        }
+
+        .menu-item {
+            display: flex;
+            align-items: center;
+            border-bottom: 1px dashed #c9b4a7;
+            padding: 15px 5px;
+            font-family: Georgia, serif;
+            font-size: 20px;
+        }
+
+        .food-icon {
+            width: 45px;
+            font-size: 25px;
+        }
+
+        .price {
+            margin-left: auto;
+            color: #e94c00;
+            font-family: Arial, sans-serif;
+            font-size: 17px;
+            font-weight: bold;
+        }
+
+        .contact p {
+            font-size: 17px;
+            margin: 18px 0;
+        }
+
+        .icon {
+            color: #ff9800;
+            margin-right: 12px;
+            font-size: 20px;
+        }
+
+        .social {
+            display: flex;
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        .social span {
+            background-color: #50342d;
+            color: white;
+            width: 45px;
+            height: 45px;
+            border-radius: 30%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 19px;
+        }
+
+        @media (max-width: 600px) {
+            .section {
+                margin: 26px 12px;
+                padding: 15px;
+            }
+
+            header h1 {
+                font-size: 20px;
+            }
+
+            .font-box {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1> Baku Coffee House</h1>
+    <p>Fresh coffee every morning since 2010</p>
+</header>
+
+<div class="section">
+    <h2>Part 1 — Font Families</h2>
+
+    <div class="fonts">
+        <div class="font-box times">
+            <small>"Times New Roman", serif</small>
+            <p>Fresh coffee every morning</p>
+        </div>
+
+        <div class="font-box arial">
+            <small>Arial, sans-serif</small>
+            <p>Fresh coffee every morning</p>
+        </div>
+
+        <div class="font-box courier">
+            <small>"Courier New", monospace</small>
+            <p>Fresh coffee every morning</p>
+        </div>
+
+        <div class="font-box">
+            <small>Cursive font</small>
+            <p style="font-family:cursive;">Fresh coffee every morning</p>
+        </div>
+    </div>
+
+    <br>
+
+    <h2>Font Style, Weight & Variant</h2>
+
+    <div class="style-text">
+        <p>font-style: normal — Espresso</p>
+        <p style="font-style:italic;">font-style: italic — Espresso</p>
+        <p style="font-weight:bold;">font-weight: bold — Espresso</p>
+        <p style="font-variant:small-caps;">font-variant: small-caps — Espresso</p>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Part 2 — Our Menu</h2>
+
+    <div class="menu">
+        <div class="menu-item">
+            
+            <span>Cappuccino</span>
+            <span class="price">4.50 ₼</span>
+        </div>
+
+        <div class="menu-item">
+            
+            <span>Azerbaijani Tea</span>
+            <span class="price">3.00 ₼</span>
+        </div>
+
+        <div class="menu-item">
+            
+            <span>Cheesecake</span>
+            <span class="price">6.00 ₼</span>
+        </div>
+
+        <div class="menu-item">
+           
+            <span>Ice Cream</span>
+            <span class="price">3.50 ₼</span>
+        </div>
+    </div>
+</div>
+
+<div class="section contact">
+    <h2>Part 3 — Contact Us</h2>
+
+    <p><span class="icon">📍</span> 28 Nizami Street, Baku</p>
+    <p><span class="icon">☎</span> +994 12 555 12 12</p>
+    <p><span class="icon">✉</span> hello@bakucoffee.az</p>
+    <p><span class="icon">◷</span> Every day 08:00 – 22:00</p>
+
+    <div class="social">
+        <span>f</span>
+        <span>◎</span>
+        <span>♥</span>
+        <span>▶</span>
+    </div>
+</div>
+
+</body>
+</html>
